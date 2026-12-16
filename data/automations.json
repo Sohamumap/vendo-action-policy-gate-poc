@@ -1,0 +1,7 @@
+[{"name": "Weekly lead follow-up", "user": "maya", "steps": [
+   {"action": "crm.search"}, {"action": "sheets.append", "count": 12}, {"action": "gmail.send", "count": 12}]},
+ {"name": "Clean up old deals", "user": "maya", "steps": [
+   {"action": "crm.list"}, {"action": "crm.delete", "count": 340}]},
+ {"name": "Intern sync", "user": "intern", "steps": [
+   {"action": "crm.list"}, {"action": "sheets.update", "count": 80}]},
+ {"name": "Bonus run", "user": "maya", "steps": [{"action": "payroll.pay"}]}]

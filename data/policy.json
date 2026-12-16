@@ -1,0 +1,4 @@
+{"users": {"maya": {"systems": ["crm", "sheets", "gmail"], "max_kind": "external"},
+           "intern": {"systems": ["crm", "sheets"], "max_kind": "read"}},
+ "always_approve": ["destructive"],
+ "blocked_systems": ["payroll"]}
